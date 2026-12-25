@@ -13,8 +13,8 @@
         body {
             margin: 0;
             font-family: Arial, sans-serif;
-            background: #f4f7fb;
-            color: #172b40;
+            background: #eef4f8;
+            color: #1b2f45;
         }
 
         header {
@@ -50,11 +50,6 @@ nav a:hover {
     transform: translateY(-3px);
 } 
 
-        nav a:hover {
-            background: #159b91;
-            border-radius: 5px;
-        }
-
         .page {
             display: none;
             padding: 35px 20px;
@@ -68,8 +63,10 @@ nav a:hover {
         }
 
         h2 {
-            color: #159b91;
-        }
+    color: #102b46;
+    font-size: 28px;
+    margin-bottom: 18px;
+}
 
 
 .welcome {
@@ -161,10 +158,16 @@ box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
     gap: 35px;
     flex-wrap: wrap;
 }
-
 nav a {
     color: white;
     text-decoration: none;
+    padding: 12px 20px;
+    display: inline-block;
+    font-weight: bold;
+    font-size: 15px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
   
     
   
@@ -1139,6 +1142,167 @@ nav a.active {
         gap: 12px;
     }
 }
+
+/* ===== CYBER SKILLS PROFESSIONAL DESIGN ===== */
+
+/* Main website appearance */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef4f8;
+    color: #1b2f45;
+    line-height: 1.7;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #10243b, #176b68);
+    color: white;
+    padding: 30px 15px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+/* Navigation */
+nav {
+    background: #102b46;
+    padding: 15px 10px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    display: inline-block;
+    font-weight: bold;
+    font-size: 15px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+    background: #18a879;
+    color: white;
+}
+
+/* Main content */
+.page {
+    max-width: 1000px;
+    margin: auto;
+    padding: 35px 20px;
+    min-height: 350px;
+}
+
+.page.active {
+    display: block;
+}
+
+h2 {
+    color: #102b46;
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+h3 {
+    line-height: 1.4;
+}
+
+/* Welcome section */
+.welcome {
+    background: linear-gradient(135deg, #10243b, #176b68);
+    color: white;
+    padding: 65px 25px;
+    text-align: center;
+    border-radius: 18px;
+    margin: 20px 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.welcome h2 {
+    color: #45c9b9;
+    font-size: 32px;
+}
+
+/* Images */
+.hero-image,
+.section-image,
+.project-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 20px auto;
+}
+
+.section-image,
+.project-image {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+}
+
+/* Buttons */
+button {
+    background: #18a879;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #102b46;
+}
+
+/* Footer */
+footer {
+    background: #102b46;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 40px;
+    border-top: 5px solid #18a879;
+}
+
+footer p {
+    line-height: 1.8;
+    margin: 8px 0;
+}
+
+/* Mobile and small screens */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav a {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+    .page {
+        padding: 20px 12px;
+    }
+
+    .welcome {
+        padding: 40px 15px;
+    }
+
+    .welcome h2 {
+        font-size: 25px;
+    }
+}
+        
 </style>
 </head>
 <body>
